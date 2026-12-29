@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option go_package = "/pb";
+
+package proto;
+
+// エラー
+message Error {
+  // エラーの種類
+  string type = 1;
+  // エラーメッセージ
+  string message = 2;
+}
